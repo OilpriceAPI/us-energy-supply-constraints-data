@@ -1,5 +1,7 @@
 # U.S. Energy Supply Constraints — Weekly Historical Index & EIA Source Series (v0.4)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24665044.svg)](https://doi.org/10.5281/zenodo.24665044)
+
 Reproducible multi-year dataset and technical methodology (`v0.4`) for the [OilPriceAPI U.S. Energy Supply Constraints Index](https://www.oilpriceapi.com/energy-constraints) covering the United States (`us`) and Petroleum Administration for Defense Districts (`padd1`–`padd5`).
 
 ## Dataset Summary (`2026-11-29` Build)

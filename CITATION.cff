@@ -6,6 +6,7 @@ authors:
   - name: "OilPriceAPI Research"
     affiliation: "OilPriceAPI"
 version: "0.4.0-2026.11.29"
+doi: "10.5281/zenodo.24665044"
 date-released: 2026-11-29
 url: "https://www.oilpriceapi.com/energy-constraints"
 repository-code: "https://github.com/OilpriceAPI/us-energy-supply-constraints-data"
