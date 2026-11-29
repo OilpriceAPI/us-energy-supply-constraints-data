@@ -1,0 +1,145 @@
+{
+  "dataset": "U.S. Energy Supply Constraints \u2014 Weekly Historical Index & EIA Source Series",
+  "methodology_version": "v0.4",
+  "methodology_changed_on": "2026-11-19",
+  "built_at_utc": "2026-11-29T22:30:31Z",
+  "source_agency": "U.S. Energy Information Administration (EIA)",
+  "source_rights_notice": "Underlying weekly observations are published by the U.S. Energy Information Administration (EIA), a U.S. federal agency (public domain at the source under 17 U.S.C. 105). OilPriceAPI grants no rights in upstream agency data. OilPriceAPI's methodology, derived index schema, documentation, and reference code are released under CC-BY-4.0 and MIT.",
+  "tables": {
+    "eia_weekly_observations": {
+      "rows": 44776,
+      "first_period": "1982-08-20",
+      "last_period": "2026-11-20",
+      "parquet_bytes": 271562,
+      "csv_bytes": 3277500
+    },
+    "constraint_components_weekly": {
+      "rows": 44776,
+      "first_period": "1982-08-20",
+      "last_period": "2026-11-20",
+      "parquet_bytes": 1478391,
+      "csv_bytes": 7354044
+    },
+    "constraint_index_weekly": {
+      "rows": 4557,
+      "first_period": "2012-01-06",
+      "last_period": "2026-11-20",
+      "parquet_bytes": 188765,
+      "csv_bytes": 487964
+    }
+  },
+  "empirical_highlights": {
+    "us_peak_v04_weeks": [
+      {
+        "period": "2022-08-12",
+        "score_v04": 76.9,
+        "condition_v04": "tight",
+        "score_v03": 71.1
+      },
+      {
+        "period": "2022-02-11",
+        "score_v04": 75.6,
+        "condition_v04": "tight",
+        "score_v03": 83.1
+      },
+      {
+        "period": "2022-08-19",
+        "score_v04": 75.4,
+        "condition_v04": "tight",
+        "score_v03": 71.1
+      },
+      {
+        "period": "2022-08-26",
+        "score_v04": 75.2,
+        "condition_v04": "tight",
+        "score_v03": 67.6
+      },
+      {
+        "period": "2022-01-28",
+        "score_v04": 74.2,
+        "condition_v04": "tight",
+        "score_v03": 76.0
+      }
+    ],
+    "padd1_peak_v04_weeks": [
+      {
+        "period": "2019-10-25",
+        "score_v04": 86.7,
+        "condition_v04": "critical"
+      },
+      {
+        "period": "2012-11-02",
+        "score_v04": 82.1,
+        "condition_v04": "tight"
+      },
+      {
+        "period": "2012-11-23",
+        "score_v04": 79.6,
+        "condition_v04": "tight"
+      }
+    ]
+  },
+  "live_parity_check": {
+    "live_snapshot_url": "https://www.oilpriceapi.com/api/energy-constraints/snapshot",
+    "live_generated_at": "2026-11-29T22:30:29.161Z",
+    "live_methodology": "v0.4",
+    "checked_regions": [
+      {
+        "region": "us",
+        "period": "2026-11-20",
+        "live_score": 49.2,
+        "computed_score": 49.2,
+        "abs_diff": 0.0,
+        "live_condition": "normal",
+        "computed_condition": "normal"
+      },
+      {
+        "region": "padd1",
+        "period": "2026-11-20",
+        "live_score": 57.1,
+        "computed_score": 57.1,
+        "abs_diff": 0.0,
+        "live_condition": "normal",
+        "computed_condition": "normal"
+      },
+      {
+        "region": "padd2",
+        "period": "2026-11-20",
+        "live_score": 49.4,
+        "computed_score": 49.4,
+        "abs_diff": 0.0,
+        "live_condition": "normal",
+        "computed_condition": "normal"
+      },
+      {
+        "region": "padd3",
+        "period": "2026-11-20",
+        "live_score": 37.4,
+        "computed_score": 37.4,
+        "abs_diff": 0.0,
+        "live_condition": "normal",
+        "computed_condition": "normal"
+      },
+      {
+        "region": "padd4",
+        "period": "2026-11-20",
+        "live_score": 52.2,
+        "computed_score": 52.2,
+        "abs_diff": 0.0,
+        "live_condition": "normal",
+        "computed_condition": "normal"
+      },
+      {
+        "region": "padd5",
+        "period": "2026-11-20",
+        "live_score": 56.5,
+        "computed_score": 56.5,
+        "abs_diff": 0.0,
+        "live_condition": "normal",
+        "computed_condition": "normal"
+      }
+    ],
+    "mismatches": [],
+    "parity_passed": true
+  }
+}

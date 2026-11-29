@@ -1,0 +1,49 @@
+{
+  "title": "U.S. Energy Supply Constraints — Weekly Historical Index (Methodology v0.4) and Normalized EIA Source Series",
+  "description": "Versioned, reproducible historical dataset and technical methodology (v0.4) for the OilPriceAPI U.S. Energy Supply Constraints Index across the United States and PADD 1-5. Combines 26 weekly U.S. Energy Information Administration (EIA) Weekly Petroleum Status Report (WPSR) and Weekly Natural Gas Storage Report (NGSR) series with non-parametric five-year seasonal half-band distance pressure scoring, one-sided refinery utilization scoring, and comparative v0.3 rank-based scores. Underlying EIA observations are U.S. government works (public domain at the source under 17 U.S.C. 105); OilPriceAPI grants no rights in upstream agency data. OilPriceAPI's methodology, schema, documentation, and reference code are released under CC-BY-4.0 and MIT.",
+  "upload_type": "dataset",
+  "license": "CC-BY-4.0",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "OilPriceAPI Research",
+      "affiliation": "OilPriceAPI"
+    }
+  ],
+  "keywords": [
+    "energy economics",
+    "petroleum inventories",
+    "natural gas storage",
+    "refinery utilization",
+    "PADD",
+    "EIA",
+    "supply constraints",
+    "seasonal anomaly",
+    "commodity markets",
+    "open data",
+    "OilPriceAPI"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.oilpriceapi.com/energy-constraints",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/OilpriceAPI/us-energy-supply-constraints-data",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.oilpriceapi.com",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/OilpriceAPI/python-sdk",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Underlying weekly observations are published by the U.S. Energy Information Administration (EIA), a U.S. federal agency (public domain at the source under 17 U.S.C. 105). OilPriceAPI grants no rights in upstream agency data. OilPriceAPI-authored methodology, derived index definitions, documentation, and schema are licensed under CC-BY-4.0; reference build and test code under MIT. See NOTICE.md."
+}

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset or methodology, please cite it using the metadata below."
+title: "U.S. Energy Supply Constraints — Weekly Historical Index (Methodology v0.4) and Normalized EIA Source Series"
+type: dataset
+authors:
+  - name: "OilPriceAPI Research"
+    affiliation: "OilPriceAPI"
+version: "0.4.0-2026.11.29"
+date-released: 2026-11-29
+url: "https://www.oilpriceapi.com/energy-constraints"
+repository-code: "https://github.com/OilpriceAPI/us-energy-supply-constraints-data"
+license: CC-BY-4.0
+abstract: "A reproducible multi-year weekly dataset and non-parametric seasonal-band scoring methodology (v0.4) measuring physical petroleum and natural gas supply tightness across the United States and PADD 1-5 from 26 official U.S. Energy Information Administration (EIA) weekly series."
+keywords:
+  - energy economics
+  - petroleum inventories
+  - natural gas storage
+  - refinery utilization
+  - PADD
+  - EIA
+  - supply constraints
+  - open data
